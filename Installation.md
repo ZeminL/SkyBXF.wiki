@@ -1,21 +1,19 @@
 
-# Installation
 Before installation, please locate the location in which your SkyrimVR local files are stored. Users who purchased and installed SkyrimVR on Steam may open the directory in the game properties by selecting Browse Local Files.
 ![image](https://user-images.githubusercontent.com/104492587/166401024-8ea691c1-7155-4fb8-bd8c-30cedf561a12.png)
-1. Install Mod Organizer 2
-***
-2. We highly advise any users who wish to utilize SkyBXF to use the Mod Organizer 2 program to install and manage all essential modules and begin Skyrim VR; the official link is provided below. <br />
+### 1. Install Mod Organizer 2
+We highly advise any users who wish to utilize SkyBXF to use the Mod Organizer 2 program to install and manage all essential modules and begin Skyrim VR; the official link is provided below. <br />
 [https://www.nexusmods.com/skyrimspecialedition/mods/6194](https://www.nexusmods.com/skyrimspecialedition/mods/6194) <br />
 When you first launch Mod Organizer 2, you must configure the SkyrimVR local directory; please link it to the directory you just discovered.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401212-3ccf92d6-eef0-458e-8831-6e3a79e9733d.png)
 ![image](https://user-images.githubusercontent.com/104492587/166401218-ba114e49-be27-451c-b97b-2de8bd29edd6.png)
 ***
-3. install SKSE framework<br />
+### 2. install SKSE framework<br />
 SKSE VR 2.0.12 [https://skse.silverlock.org](https://skse.silverlock.org/)<br />
 SKSE VR framework is the basis for all mods to run, which you may download as mentioned in the link. Extract the downloaded zip file to the SkyrimVR directory and replace it.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401296-db61346d-b438-4412-92be-06b16a7dddf9.png)
 ***
-4. install the required mods
+### 3. install the required mods
 * UIExtensions 1.2.0 https://www.nexusmods.com/skyrimspecialedition/mods/17561
 * SkyUI VR 1.2.1 https://github.com/Odie/skyui-vr/releases/
 * JContainers VR 4.1.13 https://www.nexusmods.com/skyrimspecialedition/mods/16495<br />
@@ -24,7 +22,7 @@ For a speedy installation, we recommend using Mod Organizer 2. Select the icon a
 ![image](https://user-images.githubusercontent.com/104492587/166401392-a2bc53f5-76bb-410a-9fcd-898ca097ad9b.png)
 ![image](https://user-images.githubusercontent.com/104492587/166401502-4a21b43c-345a-4179-b65c-aa544dd4e23b.png)
 ***
-5. Install SkyBXF
+### 4. Install SkyBXF
 The SkyBXF installation file is available at the link, the downloaded and unpacked file is shown in the picture.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401533-88c1d89e-dfd1-477b-9908-f5cf3cd393d6.png)
 
@@ -32,7 +30,7 @@ Place the Data folder in the SkyrimVR local directory and the My Games folder in
 You may utilize the setup.exe installation file for a rapid installation; simply navigate to the SkyrimVR local directory indicated below (the directory address in the photo is an example; please navigate to your own computer's SkyrimVR local directory).<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401454-d2d8812c-8271-44be-a19c-3fcb25db2d6a.png)
 ***
-6. Everything is ready
+### 5. Everything is ready
 If you notice three files as indicated in the image, UIExtension, SkyUI SE, and SkyBXF have been successfully installed.<br />
 Please examine the three files and sort them as shown in the image, then pick SKSE as the launch method and click "Run" to start.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401646-7eeed056-41a8-4012-b73d-5b39dc63fad0.png)
