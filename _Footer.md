@@ -1,4 +1,4 @@
-This wiki and the [README](https://github.com/ZeminL/SkyBXF/readme) document contains a
+This wiki and the [README](https://github.com/ZeminL/SkyBXF#readme) document contains a
 lot of information, please take your time and read these instructions carefully.
 
 Please begin with the [installation section](https://github.com/ZeminL/SkyBXF/wiki/Installation) if you are a new SkyBXF user. 
