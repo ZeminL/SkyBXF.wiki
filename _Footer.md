@@ -6,7 +6,7 @@ Please begin with the [installation section](https://github.com/ZeminL/SkyBXF/wi
 Example is the quickest way to get started with SkyBXF. Browse the [examples](https://github.com/ZeminL/SkyBXF/wiki/Example) for inspiration, then start making your own experiments!
 
 
-If you have any questions about the SkyBXF usage, please contact the author
+If you have any questions about the SkyBXF usage, please contact us. email@iszemin.liu@gmail.com
   or want to share some information with the
 Guard community, please go to one of the following places:
 
