@@ -37,13 +37,19 @@ Open any of the defaultActivateSelfTRIG and look at the Scripts section.<br />
 ![image](https://user-images.githubusercontent.com/104492587/181919022-65ca4a89-d721-4c42-a705-32ccca10b799.png)
 
 Click Add and all available scripts will be displayed.<br />
+
 ![image](https://user-images.githubusercontent.com/104492587/181919034-09c4b2c2-117c-412a-a70d-8c646fef63f3.png)
 
 Select New Script to create a new script.<br />
+
 ![image](https://user-images.githubusercontent.com/104492587/181919055-bda613ae-d1f0-4692-8995-e2d7c2f4269a.png)
+
 Change the name, the rest is default. Click OK and the script is added to the trigger. As shown in the image below.<br />
+
 ![image](https://user-images.githubusercontent.com/104492587/181919069-254ab757-c4fa-4ee9-8085-0ff862e686ed.png)
+
 Right-click on the script name and select "edit sourse" to open the script editor. As shown in the image below.<br />
+
 ![image](https://user-images.githubusercontent.com/104492587/181919104-4314b04c-aaac-405d-bda9-3862e1f4c131.png)
 
 The scripting language used by Creation Kit is Papyrus, and its detailed API can be found at the following link:
