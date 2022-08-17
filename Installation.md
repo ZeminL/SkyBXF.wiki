@@ -39,7 +39,6 @@ If you notice three files as indicated in the image, UIExtension, SkyUI SE, and 
 *Clicking "Refresh" might not always work. To ensure everything is ready, please close Mod Organizer and re-open the Mod Organizer program.
 
 Then examine the Mod Organizer GUI and check if the three files are sorted in the order shown in the image below. Remember to click the dropdown menu and select "SKSE" as the launch method (as opposed to the default "Skyrim VR") and click "Run" to start.<br />
-![image](https://user-images.githubusercontent.com/104492587/166401646-7eeed056-41a8-4012-b73d-5b39dc63fad0.png)
 ![cf613866d527d7897fe97bd5e9f7933](https://user-images.githubusercontent.com/104492587/185150422-b8684db3-7d84-4633-8649-6dc2663c36c9.png)
 
 
