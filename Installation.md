@@ -10,7 +10,7 @@ When you launch Mod Organizer 2, you must configure the SkyrimVR local directory
 ***
 ### 2. install SKSE framework<br />
 SKSE VR 2.0.12 [https://skse.silverlock.org](https://skse.silverlock.org/)<br />
-SKSE VR framework is the basis for all mods to run, which you may download as mentioned in the link. Extract the downloaded zip file to the SkyrimVR directory and replace it.<br />
+SKSE VR framework is the basis for all mods to run, which you may download as mentioned in the link. Extract the downloaded zip file to the SkyrimVR directory (After extraction, your Skyrim folder be similar to the one shown in the image below).<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401296-db61346d-b438-4412-92be-06b16a7dddf9.png)
 ***
 ### 3. install the required mods
