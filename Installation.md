@@ -27,7 +27,7 @@ If installation of the mods are successful, it should be listed in Mod Organizer
 
 ***
 ### 4. Install SkyBXF
-The SkyBXF installation file is available at the link, the downloaded and unpacked file is shown in the picture.<br />
+The SkyBXF installation file is available at the [link](https://github.com/ZeminL/SkyBXF/releases), the downloaded and unpacked file is shown in the picture.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401533-88c1d89e-dfd1-477b-9908-f5cf3cd393d6.png)
 
 Place the Data folder in the SkyrimVR local directory and the My Games folder in the "My Documents" folder to complete the installation.<br />
