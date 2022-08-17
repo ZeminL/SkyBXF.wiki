@@ -30,8 +30,7 @@ If installation of the mods are successful, it should be listed in Mod Organizer
 The SkyBXF installation file is available at the [link](https://github.com/ZeminL/SkyBXF/releases), the downloaded and unpacked file is shown in the picture.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401533-88c1d89e-dfd1-477b-9908-f5cf3cd393d6.png)
 
-Place the Data folder in the SkyrimVR local directory and the My Games folder in the "My Documents" folder to complete the installation.<br />
-You may utilize the setup.exe installation file for a rapid installation; simply navigate to the SkyrimVR local directory indicated below (the directory address in the photo is an example; please navigate to your own computer's SkyrimVR local directory).<br />
+*CAUTION* Remember to install SkyBXF to the correct directories. Simply click "Browse" and navigate to the SkyrimVR local directory as shown in the image below (the directory address in the photo is an example; please navigate to your own computer's SkyrimVR local directory).<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401454-d2d8812c-8271-44be-a19c-3fcb25db2d6a.png)
 ***
 ### 5. Everything is ready
