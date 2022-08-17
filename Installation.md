@@ -23,7 +23,6 @@ For a speedy installation, we recommend using Mod Organizer 2. Select the icon a
 ![image](https://user-images.githubusercontent.com/104492587/166401392-a2bc53f5-76bb-410a-9fcd-898ca097ad9b.png)
 
 If installation of the mods are successful, it should be listed in Mod Organizer 2 GUI as shown in the image below:
-![image](https://user-images.githubusercontent.com/104492587/166401502-4a21b43c-345a-4179-b65c-aa544dd4e23b.png)
 ![92a953b4dd94b76392c8408fdf2853a](https://user-images.githubusercontent.com/104492587/185146961-92fb0b62-c78d-4eea-9777-f9776fe84047.png)
 
 ***
