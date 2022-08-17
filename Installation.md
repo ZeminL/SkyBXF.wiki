@@ -1,10 +1,10 @@
 
-Before installation, please locate the location in which your SkyrimVR local files are stored. Users who purchased and installed SkyrimVR on Steam may open the directory in the game properties by selecting Browse Local Files.
+Before installation, please locate the location in which your SkyrimVR local files are stored. Users who purchased and installed SkyrimVR on Steam may open the directory in the game properties by selecting Browse Local Files as shown in the image below.
 ![image](https://user-images.githubusercontent.com/104492587/166401024-8ea691c1-7155-4fb8-bd8c-30cedf561a12.png)
 ### 1. Install Mod Organizer 2
 We highly advise any users who wish to utilize SkyBXF to use the Mod Organizer 2 program to install and manage all essential modules and begin Skyrim VR; the official link is provided below. <br />
 [https://www.nexusmods.com/skyrimspecialedition/mods/6194](https://www.nexusmods.com/skyrimspecialedition/mods/6194) <br />
-When you first launch Mod Organizer 2, you must configure the SkyrimVR local directory; please link it to the directory you just discovered.<br />
+When you first launch Mod Organizer 2, you must configure the SkyrimVR local directory; please link it to the location in which your SkyrimVR local files are stored (see above image for details).<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401212-3ccf92d6-eef0-458e-8831-6e3a79e9733d.png)
 ![image](https://user-images.githubusercontent.com/104492587/166401218-ba114e49-be27-451c-b97b-2de8bd29edd6.png)
 ***
