@@ -21,6 +21,8 @@ SKSE VR framework is the basis for all mods to run, which you may download as me
 These files may be obtained from the official URL above, and the installation instructions can be found in the description of the link.<br />
 For a speedy installation, we recommend using Mod Organizer 2. Select the icon as indicated and choose the zip file you just downloaded. After installation, check the box to load it in SkyrimVR.<br />
 ![image](https://user-images.githubusercontent.com/104492587/166401392-a2bc53f5-76bb-410a-9fcd-898ca097ad9b.png)
+
+If installation of the mods are successful, it should be listed in Mod Organizer 2 GUI as shown in the image below:
 ![image](https://user-images.githubusercontent.com/104492587/166401502-4a21b43c-345a-4179-b65c-aa544dd4e23b.png)
 ***
 ### 4. Install SkyBXF
